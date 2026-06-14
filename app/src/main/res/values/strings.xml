@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Coin Clicker Demo</string>
+    <string name="coins_count">Coins: %1$d</string>
+    <string name="watch_ad_reward">Watch Ad for 50 Coins 📺</string>
+    <string name="interstitial_info">Interstitial Ads: Shown every 10 taps. These are full-screen ads that usually appear at natural break points in an app, like between levels.</string>
+    <string name="rewarded_info">Rewarded Ads: Users choose to watch to get a reward (like coins). High engagement for developers!</string>
+    <string name="banner_info">Banner Ad: Small ad at the bottom. Constant visibility without interrupting gameplay.</string>
+
+    <!-- Google Official Test Ad Unit IDs -->
+    <string name="banner_ad_unit_id">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="interstitial_ad_unit_id">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="rewarded_ad_unit_id">ca-app-pub-3940256099942544/5224354917</string>
+</resources>
